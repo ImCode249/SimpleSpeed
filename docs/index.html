@@ -37,6 +37,9 @@
   .quote span { color:var(--accent); }
   .header-img { border-radius:20px; margin:0 auto; box-shadow:0 30px 80px rgba(0,0,0,.45); }
   footer { text-align:center; color:var(--muted); font-size:14px; padding:40px 0 60px; }
+  .plink { color:var(--accent); }
+  footer .plink { color:var(--muted); }
+  footer .plink:hover { color:var(--fg); }
   @media (max-width:560px){ nav a { display:none; } section { padding:56px 0; } }
 </style>
 </head>
@@ -45,7 +48,7 @@
 <div class="wrap">
   <nav>
     <div class="brand"><img src="images/icon.png" alt="SimpleSpeed app icon">SimpleSpeed</div>
-    <div><a href="#features">Features</a><a href="#why">Why</a><a href="https://apps.apple.com/de/app/simplespeed/id6746661390">App Store</a></div>
+    <div><a href="#features">Features</a><a href="#why">Why</a><a href="https://apps.apple.com/de/app/simplespeed/id6746661390">App Store</a><a href="privacy.html">Privacy</a></div>
   </nav>
 </div>
 
@@ -68,7 +71,7 @@
       <div class="card"><div class="ico">📈</div><h3>Max &amp; Average</h3><p>Swipe for your top speed and your average speed of the session.</p></div>
       <div class="card"><div class="ico">🎵</div><h3>Music controls</h3><p>Play, pause and skip without leaving the speedometer.</p></div>
       <div class="card"><div class="ico">🌙</div><h3>Keeps tracking</h3><p>Continues in the background, even when you lower your wrist.</p></div>
-      <div class="card"><div class="ico">🔒</div><h3>Private</h3><p>Saves no data. Close the app and all tracking stops.</p></div>
+      <div class="card"><div class="ico">🔒</div><h3>Private</h3><p>Saves no data. Close the app and all tracking stops. <a class="plink" href="privacy.html">Privacy policy</a></p></div>
     </div>
   </div>
 </section>
@@ -82,7 +85,7 @@
 </section>
 
 <footer>
-  <div class="wrap"><p><a class="badge" href="https://apps.apple.com/de/app/simplespeed/id6746661390">Get SimpleSpeed on the App Store</a></p>SimpleSpeed · A simple speed tracking app for Apple Watch. Nothing else.</div>
+  <div class="wrap"><p><a class="badge" href="https://apps.apple.com/de/app/simplespeed/id6746661390">Get SimpleSpeed on the App Store</a></p>SimpleSpeed · A simple speed tracking app for Apple Watch. Nothing else.<br><a class="plink" href="privacy.html">Privacy Policy</a></div>
 </footer>
 
 </body>
